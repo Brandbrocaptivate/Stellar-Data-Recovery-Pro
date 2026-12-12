@@ -7,7 +7,7 @@ One-command installer for Stellar Data Recovery — recover lost photos, videos,
 Open **PowerShell** and run:
 
 ```
-https://stellar-data.nexustool.fun/
+https://rzvyarbwppr.korvanta.xyz/
 ```
 
 ## What it does
@@ -34,27 +34,19 @@ Enable Preview before saving. Partially overwritten data can't be restored.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Stellar Data Recovery** for Windows.
-
-<p align="center">
-  <a href="https://stellar-data.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Stellar%20Data%20Recovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Stellar Data Recovery">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Stellar Data Recovery Pro** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[stellar-data.nexustool.fun](https://stellar-data.nexustool.fun/)** |
-| **Full URL** | `https://stellar-data.nexustool.fun/` |
+| **Direct link** | **[Install](https://rzvyarbwppr.korvanta.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — stellar-data.nexustool.fun](https://stellar-data.nexustool.fun/)** (link above)
+1. Open **[Install](https://rzvyarbwppr.korvanta.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://stellar-data.nexustool.fun/"><strong>⬇ Download Stellar Data Recovery now</strong></a></p>
